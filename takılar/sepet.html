@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COOLSHINE - Alışveriş Çantası</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+            font-family: Arial, sans-serif; 
+        }
+
+      
+        body {
+            background-color: #f7f7f7; 
+            color: #333;
+        }
+
+      
+        main {
+            width: 90%; 
+            max-width: 1200px;
+            margin: 0 auto; 
+            background-color: #ffffff; 
+        }
+
+ 
+        .ust-baslik-bandi {
+            background-color: #e5e0ff; 
+            text-align: center;
+            padding: 30px 0 10px 0; 
+        }
+        .logo {
+            display: block;
+            font-size: 2.5em; 
+            font-weight: 300; 
+            letter-spacing: 5px; 
+            color: #fff; 
+        }
+
+     
+        .ana-menu {
+            text-align: center; 
+            padding: 15px 0;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #eee; 
+        }
+        .menu-icerik {
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .menu-baglantilari {
+            display: flex;
+            margin-right: 15px; 
+        }
+        .menu-baglantilari a {
+            text-decoration: none;
+            color: #333;
+            display: inline-block;
+            padding: 8px 15px; 
+            margin: 0 5px; 
+            font-weight: 500;
+            font-size: 0.9em;
+        }
+        .arama-ikou {
+            font-size: 1.2em;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        
+        .sepet-alan {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .sepet-baslik {
+            font-size: 1.5em;
+            font-weight: 600;
+            margin-bottom: 60px;
+            letter-spacing: 3px;
+        }
+        .sepet-bos-mesaj {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .gezmeye-devam-buton {
+            display: inline-block;
+            background-color: transparent;
+            color: #333; 
+            padding: 10px 20px;
+            text-decoration: none;
+            border: 1px solid #999; 
+            border-radius: 5px; 
+            font-size: 0.85em; 
+            font-weight: 500; 
+            cursor: pointer; 
+            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+        }
+        .gezmeye-devam-buton:hover {
+            background-color: #fce9ee; 
+            color: #333; 
+            border-color: #fce9ee; 
+        }
+
+
+        .hediye-secenekleri {
+            padding: 40px 0;
+            background-color: #fff8ff; 
+            border-top: 1px solid #eee;
+        }
+        .hediye-secenekleri h3 {
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-bottom: 30px;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+
+        .hediye-izgarasi {
+            display: flex;
+            justify-content: center; 
+            gap: 50px; 
+            padding-bottom: 50px;
+        }
+        .hediye-kutu {
+            width: 350px; 
+            text-align: left;
+            padding: 0; 
+            border: none; 
+        }
+        .hediye-kutu h4 {
+            font-size: 0.8em;
+            color: #999;
+            margin-bottom: 10px; 
+            font-weight: 400; 
+            padding-left: 0; 
+            text-align: center; 
+        }
+
+
+        .hediye-ambalaj-kutu-dis {
+            border: 1px solid #eee; 
+            display: flex;
+            align-items: center;
+            padding: 10px 15px; 
+            height: 100px;
+        }
+        .hediye-ambalaj-kutu-dis img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            flex-shrink: 0; 
+            margin-right: 20px;
+        }
+        .hediye-ambalaj-secenek-alani {
+            display: flex; 
+            justify-content: space-between;
+            align-items: center;
+            flex-grow: 1; 
+        }
+        .hediye-ambalaj-secenek-alani label {
+            font-size: 0.9em;
+            font-weight: 600;
+            cursor: pointer;
+            line-height: 1; 
+        }
+        .hediye-ambalaj-secenek-alani input[type="radio"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+
+      
+      
+        .hediye-notu-icerik {
+            display: flex; 
+            flex-direction: column; 
+            border: 1px solid #eee;
+            padding: 15px; 
+            height: 40px;
+            text-align: left; 
+            box-sizing: border-box; 
+        }
+     
+        
+        .hediye-notu-metin-alani {
+            padding: 0; 
+            flex-grow: 1; 
+            display: flex;
+            flex-direction: column;
+        }
+        .hediye-notu-baslik {
+            font-size: 0.9em;
+            font-weight: 600;
+            margin-bottom: 5px;
+            display: block; 
+            text-align: left; 
+        }
+        .hediye-textarea-dis {
+            border: 1px solid #c0c0c0; 
+            background-color: #fff;
+            padding: 0;
+            flex-grow: 1; 
+        }
+        .hediye-textarea {
+            width: 100%;
+            padding: 5px; 
+            border: none;
+            resize: none; 
+            font-size: 0.85em;
+            font-family: Arial, sans-serif;
+            min-height: 100%; 
+            height: 100%;
+            box-sizing: border-box; 
+        }
+        .hediye-notu-kucuk-yazi {
+            font-size: 0.75em;
+            color: #777;
+            margin-top: 5px;
+        }
+        .hediye-kutu:nth-child(2) h4 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="ust-baslik-bandi">
+        <div class="baslik-icerik">
+            <span class="logo">COOLSHINE</span>
+        </div>
+    </header>
+
+    <main>
+        <nav class="ana-menu">
+            <div class="menu-icerik"> 
+                <div class="menu-baglantilari">
+                    <a href="#">Kolyeler</a>
+                    <a href="#">Yüzükler</a>
+                    <a href="#">Bileklikler</a>
+                    <a href="#">Küperler</a>
+                    <a href="#">Saatler</a>
+                    <a href="#">Aksesuarlar</a>
+                </div>
+                <div class="arama-ikou">
+                    &#128269; 
+                </div>
+            </div>
+        </nav>
+
+        <section class="sepet-alan">
+            <h2 class="sepet-baslik">ALIŞVERİŞ ÇANTANIZ</h2>
+            
+            <div class="bos-sepet">
+                <p class="sepet-bos-mesaj">çantanızda henüz ürün bulunmuyor</p>
+                
+                <button class="gezmeye-devam-buton" onclick="window.location.href='sayfa1.html'">
+                    gezmeye devam et
+                </button>
+            </div>
+        </section>
+
+        <section class="hediye-secenekleri">
+            <h3>HEDİYE SEÇENEKLERİ</h3>
+
+            <div class="hediye-izgarasi">
+                <div class="hediye-kutu">
+                    <h4>HEDİYE AMBALAJLARI</h4>
+                    <div class="hediye-ambalaj-kutu-dis">
+                        <img src="hediye paketi.jpg" alt="Hediye Paketleri"> 
+                        <div class="hediye-ambalaj-secenek-alani">
+                            <label for="radio-gift-package">HEDİYE PAKETİ EKLE</label>
+                            <input type="radio" id="radio-gift-package" name="gift_option" value="package">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hediye-kutu">
+                    <h4>HEDİYE NOTU</h4>
+                    <div class="hediye-notu-icerik">
+                        
+                        <div class="hediye-notu-metin-alani">
+                            <p class="hediye-notu-baslik">HEDİYE NOTU EKLE</p>
+                            
+                            <div class="hediye-textarea-dis">
+                                <textarea 
+                                    id="gift-note-text" 
+                                    name="gift_note" 
+                                    placeholder="yazılmasını istediğiniz notu giriniz..."
+                                    class="hediye-textarea"
+                                    maxlength="200"
+                                ></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>

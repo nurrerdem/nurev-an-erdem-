@@ -1,0 +1,356 @@
+,<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COOLSHINE - Mücevherler</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+            font-family: Arial, sans-serif; 
+        }
+
+
+        body {
+            background-color: #f7f7f7; 
+            color: #333;
+        }
+
+        main {
+            width: 90%; 
+            max-width: 1200px;
+            margin: 0 auto; 
+            background-color: #ffffff;
+        }
+
+     
+        .ana-baslik {
+            text-align: center;
+            padding: 15px 0 5px 0;
+        }
+        .logo {
+            display: block;
+            font-size: 1.2em;
+            font-weight: 500;
+            letter-spacing: 1px;
+           
+        }
+
+     
+        .ust-afis {
+            height: 300px; 
+            background-image: url(JENNIE\ __\ like\ JENNIE\ •\ OFFICIAL\ VIDEO.jpg); 
+            background-size: cover;
+            background-position: center 30%; 
+            position: relative; 
+            color: #fff;
+            margin: 10px 0 0 0; 
+        }
+
+        .afis-yazi {
+            position: absolute; 
+            top: 30px;
+            left: 40px;
+        }
+        .afis-yazi .isim {
+            font-size: 3em;
+            font-weight: 500; 
+            letter-spacing: 5px;
+        }
+        .hemen-al-buton {
+            display: inline-block;
+            background-color: transparent; 
+            color: #fff;
+            padding: 8px 18px;
+            text-decoration: none;
+            border: 1px solid #fff; 
+            border-radius: 5px; 
+            font-size: 0.8em; 
+            font-weight: 600; 
+            margin-top: 15px; 
+            cursor: pointer; 
+            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+        }
+
+        .hemen-al-buton:hover {
+            background-color: #fff; 
+            color: #333; 
+            border-color: #fff;
+        }
+
+        .afis-slogan {
+            position: absolute; 
+            bottom: 30px;
+            right: 40px;
+            text-align: right;
+            font-size: 1.3em;
+            line-height: 1.3;
+        }
+
+        
+       .ana-menu {
+    text-align: center; 
+    padding: 15px 0;
+    margin-bottom: 25px;
+}
+.menu-icerik {
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+}
+
+.menu-baglantilari {
+    
+    display: flex;
+    margin-right: 15px; 
+}
+
+.menu-baglantilari a {
+    text-decoration: none;
+    color: #333;
+    display: inline-block;
+    padding: 8px 15px; 
+    border: 1px solid transparent; 
+    margin: 0 5px; 
+    font-weight: 500;
+    font-size: 0.9em;
+}
+.arama-ikou {
+    font-size: 1.2em;
+    color: #777;
+    margin-top: 5px; 
+}
+
+        .onecikan-urunler {
+            padding: 0 20px;
+        }
+
+        .bolum-baslik {
+            text-align: center;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+       
+        .urun-izgarasi {
+            display: flex; 
+            justify-content: space-between; 
+            flex-wrap: wrap; 
+        }
+        .urun-kutu {
+            width: 23%; 
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .urun-kutu img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .urun-isim {
+            font-size: 0.7em;
+            color: #555;
+            margin-top: 5px;
+            height: 25px; 
+            overflow: hidden; 
+        }
+
+        .fiyat-ve-etiket {
+            display: flex;
+            justify-content: space-between; 
+            align-items: center; 
+            margin-top: 5px;
+        }
+        .urun-fiyat {
+            font-weight: 500;
+            font-size: 0.8em;
+        }
+        .indirim-buton {
+            background-color: #fce9ee;
+            border: none;
+            padding: 3px 6px;
+            font-size: 0.6em;
+            font-weight: 500;
+            color: #555;
+        }
+
+        .galeri-bolum {
+            background-color: #fff8ff;
+            padding: 25px 40px 40px 40px;
+            margin: 40px 0 20px 0;
+            text-align: left;
+        }
+
+        .galeri-baslik h3 {
+            font-size: 1.4em; 
+            font-weight: 700; 
+            color: #333;
+            margin-bottom: 2px;
+        }
+        .galeri-baslik p {
+            font-size: 1em; 
+            color: #777;
+            margin-bottom: 30px;
+        }
+        
+       
+        .galeri-gorselleri {
+            display: flex;
+            justify-content: space-between;
+        }
+        .galeri-eleman {
+            width: 32%; 
+            overflow: hidden; 
+        }
+        .galeri-eleman img {
+            width: 100%;
+            height: 350px; 
+            object-fit: cover;
+            display: block;
+        }
+
+        .iletisim-alt {
+            text-align: center;
+            padding-bottom: 40px;
+        }
+
+        .iletisim-detay {
+            display: flex;
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 0 40px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .iletisim-metin {
+            text-align: left;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+        .iletisim-metin p {
+            margin: 5px 0;
+        }
+        .siparis-buton {
+            background-color: #f7e0ff;
+            border: none;
+            padding: 10px 15px;
+            font-size: 0.7em;
+            font-weight: 500;
+            text-transform: lowercase;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="ana-baslik">
+        <div class="baslik-icerik">
+            <span class="logo">COOLSHINE</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="ust-afis">
+            <div class="afis-yazi">
+                <span class="isim">JENNIE</span>
+                <a href="#" class="hemen-al-buton">Hemen Satın Alın</a> 
+            </div>
+            <div class="afis-slogan">
+                <p>COOL OLMAK<br>ÇABA DEĞİL...</p>
+            </div>
+        </section>
+
+      <nav class="ana-menu">
+            <div class="menu-icerik"> 
+                <div class="menu-baglantilari">
+                    <a href="#">Kolyeler</a>
+                    <a href="#">Yüzükler</a>
+                    <a href="#">Bileklikler</a>
+                    <a href="#">Küperler</a>
+                    <a href="#">Saatler</a>
+                    <a href="#">Aksesuarlar</a>
+                </div>
+                <div class="arama-ikou">
+                    &#128269; 
+                </div>
+            </div>
+        </nav>
+
+        <section class="onecikan-urunler">
+            <h3 class="bolum-baslik">HER ZAMAN PARLAMAK İSTEYENLERE</h3>
+            
+            <div class="urun-izgarasi">
+                <div class="urun-kutu">
+                    <img src="grillz.png" alt="Özel yapım kurdele detaylı grillz">
+                    <p class="urun-isim">Özel yapım kurdele detaylı grillz</p>
+                    <div class="fiyat-ve-etiket">
+                        <p class="urun-fiyat">2500,00 ₺</p>
+                    </div>
+                </div>
+                <div class="urun-kutu">
+                    <img src="Elle Engagement Rings _ Jean Dousset Elle Wedding Band.jpg" alt="yüzük seti 2li">
+                    <p class="urun-isim">yüzük seti 2li</p>
+                    <div class="fiyat-ve-etiket">
+                        <p class="urun-fiyat">850,00 ₺</p>
+                    </div>
+                </div>
+                <div class="urun-kutu">
+                    <img src="müchevher seti.png" alt="mücevher seti">
+                    <p class="urun-isim">mücevher seti</p>
+                    <div class="fiyat-ve-etiket">
+                        <p class="urun-fiyat">950,00 ₺</p>
+                    </div>
+                </div>
+                <div class="urun-kutu">
+                    <img src="küpe.png" alt="kurdele detaylı küpe">
+                    <p class="urun-isim">küpede detaylı küpe</p>
+                    <div class="fiyat-ve-etiket">
+                        <p class="urun-fiyat">329,50 ₺</p>
+                        <button class="indirim-buton">50% indirim</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="galeri-bolum">
+            <div class="galeri-baslik">
+                <h3>Mükemmel hediyeyi bulun</h3>
+                <p>Harikaları Paylaşın</p>
+            </div>
+
+            <div class="galeri-gorselleri">
+                <div class="galeri-eleman">
+                    <img src="indir.jpg" alt="Mor taşlı kol ve omuz aksesuarı">
+                </div>
+                <div class="galeri-eleman">
+                    <img src="butterfly! 🦋.jpg" alt="Kelebekli bacak aksesuarı">
+                </div>
+                <div class="galeri-eleman">
+                    <img src="aes _ star wars _ leia organa _ ♡.jpg" alt="İnci zincir kemer">
+                </div>
+            </div>
+        </section>
+
+        <section class="iletisim-alt">
+            <h3 class="iletisim-baslik">BİZE ULAŞIN</h3>
+            <div class="iletisim-detay">
+                <div class="iletisim-metin">
+                    <p>MÜŞTERİ HİZMETLERİ NUMARASI:577 218 03 44</p>
+                    <p>E-POSTA ADRESİMİZ: coolshine@gmail.com</p>
+                </div>
+                <button class="siparis-buton" onclick="window.location.href='sepet.html'">
+    sipariş vermek için tıklayın
+</button>
+            </div>
+        </section>
+
+    </main>
+    
+</body>
+</html>
